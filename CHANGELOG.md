@@ -1,3 +1,16 @@
+0.6.2 - 2026-12-09
+
+DEUTSCH
+
+- Neue aegyptische Güter für Opferbraten und Opfermahl in die passenden Roman-Life-Untermenüs einsortiert.
+- Die Einsortierung von Sandarac-Weihrauch im Latium-Menü korrigiert.
+
+ENGLISH
+
+- Added the new Aegyptus goods Offering Roast and Sacrificial Banquet to their Roman Life submenus.
+- Fixed the placement of Sandarac Incense in the Latium menu.
+
+
 0.6.1 - 2026-11-17
 
 DEUTSCH

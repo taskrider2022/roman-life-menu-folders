@@ -170,7 +170,7 @@ extra = {
     "rl-aegyptus-khayi", "rl-base-aegyptus-khayi", pier.MOD,
 }
 mi["Dependencies"]["LoadAfter"] = sorted(mods | extra)
-mi["Version"] = "0.6.1"
+mi["Version"] = "0.6.2"
 mi["ModID"] = "roman-life-menu-folders-gammelflei"
 mi["ModName"] = {key: name for key, name, _, _ in TRANSLATIONS.values()}
 mi["Description"] = {key: description for key, _, _, description in TRANSLATIONS.values()}
