@@ -39,6 +39,8 @@ for (fam, cat), items in data.items():
         if fam not in ("latium", "albion", "aegyptus", "imperial"):
             continue
         mods.add(mid)
+        # Keep mod/option checks only; XPath checks pick an insert position, not whether the building exists.
+        conds = [c for c in conds if c.lstrip("!")[:1] in "#$"]
         v = variants[(cat, b)][fam]
         if conds not in v:
             v.append(conds)

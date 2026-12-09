@@ -83,8 +83,11 @@ for top in sorted(os.listdir(MODS)):
             root = load(p)
             if root is None:
                 continue
+            mid = modid(dp)
+            if mid is None:  # no modinfo.json: disabled mod
+                continue
             fam = FAMILIES.get(top, "other")
-            walk(root, dp, [], fam, modid(dp), {p})
+            walk(root, dp, [], fam, mid, {p})
 
 if __name__ == "__main__":
     for k in sorted(data):

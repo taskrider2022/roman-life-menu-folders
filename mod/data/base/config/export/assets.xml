@@ -377,8 +377,10 @@
   </ModOp>
 
   <Group Condition="#rl-base-aegyptus-khayi">
+  <Group Condition="$rl-aegyptus-khayi.rl_nilefish">
     <ModOp Type="remove" GUID="149688" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1556235010']" />
     <ModOp Type="add" GUID="2110000001" Path="/Values/ConstructionCategory/BuildingList"><Item><Building>1556235010</Building></Item></ModOp>
+  </Group>
   </Group>
   <Group Condition="#rl-base-aegyptus-khayi">
   <Group Condition="$rl-aegyptus-khayi.rl_melons">
@@ -387,8 +389,10 @@
   </Group>
   </Group>
   <Group Condition="#rl-base-aegyptus-khayi">
+  <Group Condition="$rl-aegyptus-khayi.rl_palmwine">
     <ModOp Type="remove" GUID="149688" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1556237020']" />
     <ModOp Type="add" GUID="2110000001" Path="/Values/ConstructionCategory/BuildingList"><Item><Building>1556237020</Building></Item></ModOp>
+  </Group>
   </Group>
   <Group Condition="#rl-base-aegyptus-khayi">
   <Group Condition="$rl-aegyptus-khayi.rl_plaitedsandals">
@@ -444,6 +448,18 @@
   <Group Condition="$rl-aegyptus-khayi.rl_persea">
     <ModOp Type="remove" GUID="152079" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1556264010']" />
     <ModOp Type="add" GUID="2110000003" Path="/Values/ConstructionCategory/BuildingList"><Item><Building>1556264010</Building></Item></ModOp>
+  </Group>
+  </Group>
+  <Group Condition="#rl-base-aegyptus-khayi">
+  <Group Condition="$rl-aegyptus-khayi.rl_offeringroast">
+    <ModOp Type="remove" GUID="152079" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1556302020']" />
+    <ModOp Type="add" GUID="2110000003" Path="/Values/ConstructionCategory/BuildingList"><Item><Building>1556302020</Building></Item></ModOp>
+  </Group>
+  </Group>
+  <Group Condition="#rl-base-aegyptus-khayi">
+  <Group Condition="$rl-aegyptus-khayi.rl_sacrificialbanquet">
+    <ModOp Type="remove" GUID="152079" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1556303020']" />
+    <ModOp Type="add" GUID="2110000003" Path="/Values/ConstructionCategory/BuildingList"><Item><Building>1556303020</Building></Item></ModOp>
   </Group>
   </Group>
   <Group Condition="#rl-base-aegyptus-khayi">
@@ -1168,14 +1184,8 @@
   </Group>
   <Group Condition="$rl-latium-khayi.rl_sandaracincense">
   <Group Condition="!#sandaracincense-khayi">
-    <Group Condition="!#exotictradepier-khayi">
-      <ModOp Type="remove" GUID="41364" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1556033006']" />
-      <ModOp Type="add" GUID="2110000000" Path="/Values/ConstructionCategory/BuildingList"><Item><Building>1556033006</Building></Item></ModOp>
-    </Group>
-    <Group Condition="#exotictradepier-khayi">
-      <ModOp Type="remove" GUID="41363" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1556033006']" />
-      <ModOp Type="add" GUID="2110000012" Path="/Values/ConstructionCategory/BuildingList"><Item><Building>1556033006</Building></Item></ModOp>
-    </Group>
+    <ModOp Type="remove" GUID="41364" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1556033006']" />
+    <ModOp Type="add" GUID="2110000000" Path="/Values/ConstructionCategory/BuildingList"><Item><Building>1556033006</Building></Item></ModOp>
   </Group>
   </Group>
   <Group Condition="$rl-latium-khayi.rl_theriac">
